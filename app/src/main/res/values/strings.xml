@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">eventosYa</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">eventosYA</string>
+    <string name="login_subtitle">Inicia sesión para continuar</string>
+    <string name="email_label">Correo electrónico</string>
+    <string name="password_label">Contraseña</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="or_continue_with">o continúa con</string>
+    <string name="google_sign_in">Continuar con Google</string>
+    <string name="no_account">¿No tienes cuenta?</string>
+    <string name="register_now">Regístrate</string>
+    <string name="show_password">Mostrar contraseña</string>
+    <string name="hide_password">Ocultar contraseña</string>
+    <string name="login_error_empty">Completa todos los campos</string>
+    <string name="login_error_invalid_email">Formato de correo inválido</string>
+    <string name="login_success_info">Se ha enviado un correo para restablecer tu contraseña</string>
+
+    <!-- Admin Home -->
+    <string name="admin_home_title">Tus Eventos</string>
+    <string name="admin_home_empty">No hay eventos registrados</string>
+    <string name="select_event_hint">Selecciona un evento para ver detalles</string>
+
+    <!-- Admin Tickets -->
+    <string name="tickets_title">Gestión de Tickets</string>
+    <string name="tickets_loading">Cargando órdenes...</string>
+    <string name="tickets_empty">No se encontraron órdenes de tickets.</string>
+    <string name="order_id_label">Orden: %s</string>
+    <string name="customer_label">Cliente: %s</string>
+    <string name="quantity_label">%d tickets</string>
+    <string name="total_label">Total: $%.2f</string>
+
+    <!-- Admin Profile -->
+    <string name="profile_title">Mi Perfil</string>
+    <string name="profile_role_label">Rol</string>
+    <string name="theme_preferences_title">Preferencias de Tema</string>
+    <string name="dynamic_color_label">Color Dinámico</string>
+    <string name="dynamic_color_desc">Usa los colores del sistema (Android 12+)</string>
+    <string name="high_contrast_label">Alto Contraste</string>
+    <string name="high_contrast_desc">Mejora la legibilidad de los elementos</string>
+    <string name="logout_button">Cerrar Sesión</string>
+</resources>
